@@ -13,7 +13,7 @@ $obj = new usuarios();
 $dados=array(
 	
 	$_POST['email'],
-	$_POST['senha']
+	$_POST['senha'] 
 	
 
 );

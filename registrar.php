@@ -1,6 +1,6 @@
 <?php
 	require_once "classes/conexao.php";
-	$obj = new conectar();
+	$obj = new conexao();
 	$conexao = $obj->conexao();
 
 	$sql = "SELECT * from usuarios where email='admin'";
@@ -76,7 +76,7 @@
 				data:dados,
 				url:"procedimentos/login/registrarUsuario.php",
 				success:function(r){
-					//alert(r);
+					alert(r);
 
 					if(r==1){
 						alert("Inserido com Sucesso!!");

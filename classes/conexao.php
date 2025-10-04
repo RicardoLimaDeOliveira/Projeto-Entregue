@@ -1,10 +1,10 @@
 <?php
 
-class conectar{
+class conexao{
     private $servidor = "localhost";
     private $user = "root";
     private $password = "";
-    private $bd = "db_poo";
+    private $bd = "atividade";
 
     public function conexao(){
 

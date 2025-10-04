@@ -3,7 +3,7 @@
 
 
 require_once "../../classes/conexao.php";
-	$c = new conectar();
+	$c = new conexao();
 		$conexao=$c->conexao();
 
 	$sql = "SELECT id_categoria, nome_categoria FROM categorias";

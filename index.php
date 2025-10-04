@@ -1,6 +1,9 @@
 <?php
 	require_once "classes/conexao.php";
-	$obj = new conectar();
+
+	
+	
+	$obj = new conexao();
 	$conexao = $obj->conexao();
 
 	$sql = "SELECT * from usuarios where email='admin'";

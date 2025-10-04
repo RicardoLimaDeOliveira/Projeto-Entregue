@@ -2,7 +2,7 @@
 
 class categorias{
 	public function adicionarCategoria($dados){
-		$c = new conectar();
+		$c = new conexao();
 		$conexao=$c->conexao();
 
 		
@@ -15,7 +15,7 @@ class categorias{
 
 
 	public function atualizarCategoria($dados){
-		$c = new conectar();
+		$c = new conexao();
 		$conexao=$c->conexao();
 
 		
@@ -27,7 +27,7 @@ class categorias{
 
 
 	public function excluirCategoria($idcategoria){
-		$c = new conectar();
+		$c = new conexao();
 		$conexao=$c->conexao();
 		
 

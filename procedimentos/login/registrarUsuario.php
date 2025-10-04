@@ -9,10 +9,10 @@ $obj = new usuarios();
 $senha = sha1($_POST['senha']);
 
 $dados=array(
-	$_POST['nome'],
-	$_POST['usuario'],
-	$_POST['email'],
-	$senha
+	$nome= $_POST['nome'],
+	$usuario= $_POST['usuario'],
+	$email= $_POST['email'],
+	$senha= $_POST['senha']
 
 );
 

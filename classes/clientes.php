@@ -2,7 +2,7 @@
 
 class clientes{
 	public function adicionarCliente($dados){
-		$c = new conectar();
+		$c = new conexao();
 		$conexao=$c->conexao();
 
 		
@@ -23,7 +23,7 @@ class clientes{
 
 
 	public function obterDadosCliente($idcliente){
-		$c = new conectar();
+		$c = new conexao();
 		$conexao=$c->conexao();
 
 		$sql = "SELECT id_cliente, nome, sobrenome, endereco, email, telefone, cpf from clientes where id_cliente='$idcliente' ";
@@ -48,7 +48,7 @@ class clientes{
 
 
 	public function atualizarCliente($dados){
-		$c = new conectar();
+		$c = new conexao();
 		$conexao=$c->conexao();
 
 		
@@ -61,7 +61,7 @@ class clientes{
 
 
 	public function excluirCliente($id){
-		$c = new conectar();
+		$c = new conexao();
 		$conexao=$c->conexao();
 		
 
